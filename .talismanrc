@@ -1,0 +1,4 @@
+fileignoreconfig:
+- filename: docker-compose.yml
+  checksum: 803de92f07a27242b8d039a9a94dbedc2d594c70c641cb3fe86514d9ae87f33f
+version: "1.0"
